@@ -1,5 +1,7 @@
 ---
 name: batch-poster-image-generation
+metadata:
+  version: 0.1.0
 description: "Batch-generate repeated educational poster images from a prompt catalog with queueing, retries, deterministic names, metadata, and A2 visual-master/upscale/layout QA. Use when the user asks to generate many poster images without one-by-one interaction."
 ---
 
